@@ -23,8 +23,8 @@ jobs:
           - samples/client/petstore/elm
           - samples/openapi3/client/elm
     steps:
-      - uses: actions/checkout@v5
-      - uses: jorelali/setup-elm@v6
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: jorelali/setup-elm@e7598712b5d6fbb5c4245a6cd757555ac153048d # v6
         with:
           elm-version: 0.19.1
       - name: Build

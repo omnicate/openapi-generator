@@ -29,11 +29,11 @@ jobs:
           - samples/client/petstore/go/
           - samples/openapi3/client/petstore/go/
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       - name: Add hosts to /etc/hosts
         run: |
             sudo echo "127.0.0.1 petstore.swagger.io" | sudo tee -a /etc/hosts
-      - uses: actions/setup-go@v6
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
       - run: go version
       - name: Install Dependencies
         working-directory: ${{ matrix.sample }}
