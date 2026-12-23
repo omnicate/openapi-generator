@@ -27,8 +27,8 @@ jobs:
           - samples/client/petstore/csharp/restsharp/standard2.0/ConditionalSerialization/
           # - samples/client/petstore/csharp/unityWebRequest/standard2.0/Petstore/
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-dotnet@v5.1.0
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/setup-dotnet@baa11fbfe1d6520db94683bd5c7a3818018e4309 # v5.1.0
         with:
           dotnet-version: 3.1.*
       - name: Build
